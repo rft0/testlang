@@ -1,0 +1,16 @@
+print(true); // expect: true
+print(false); // expect: false
+print(nil); // expect: nil
+
+print(!true); // expect: false
+print(!false); // expect: true
+
+print(1 == 1); // expect: true
+print(1 != 2); // expect: true
+print(1 < 2); // expect: true
+print(2 > 1); // expect: true
+
+print(int("123")); // expect: 123
+print(int(12.5)); // expect: 12
+print(str(123)); // expect: 123
+print(str(true)); // expect: true

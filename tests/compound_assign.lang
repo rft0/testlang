@@ -1,0 +1,27 @@
+// Basic compound assignments
+let x: number = 10;
+x += 5;
+print(x); // expect: 15
+
+let y: number = 20;
+y -= 8;
+print(y); // expect: 12
+
+let z: number = 3;
+z *= 4;
+print(z); // expect: 12
+
+let w: number = 100;
+w /= 5;
+print(w); // expect: 20
+
+// Chaining
+let a: number = 5;
+a += 3;
+a *= 2;
+print(a); // expect: 16
+
+// With expressions
+let b: number = 10;
+b += 2 + 3;
+print(b); // expect: 15

@@ -1,0 +1,6 @@
+print(1 + 2 * 3); // expect: 7
+print((1 + 2) * 3); // expect: 9
+print(10 / 2 + 5); // expect: 10
+print(10 / (2 + 3)); // expect: 2
+print(-5 + 10); // expect: 5
+print(---5); // expect: -5

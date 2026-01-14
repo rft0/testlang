@@ -1,0 +1,31 @@
+// Array Methods Test
+let arr = [1, 2];
+print("Initial array:", arr); // expect: Initial array: [1, 2]
+print("Initial length:", arr.length); // expect: Initial length: 2
+
+arr.push(3);
+print("After push(3):", arr); // expect: After push(3): [1, 2, 3]
+print("New length:", arr.length); // expect: New length: 3
+
+let last = arr.pop();
+print("Popped value:", last); // expect: Popped value: 3
+print("After pop():", arr); // expect: After pop(): [1, 2]
+print("Final length:", arr.length); // expect: Final length: 2
+
+// Map Methods Test
+let m = {"a": 1, "b": 2};
+print("Map size:", m.size); // expect: Map size: 2
+
+let keys = m.keys();
+print("Map keys length:", keys.length); // expect: Map keys length: 2
+// Keys order might not be guaranteed, so we just check length or presence if we had it.
+
+let vals = m.values();
+print("Map values length:", vals.length); // expect: Map values length: 2
+
+// Chaining (if push returned self, but it returns nil right now)
+// Let's check a simple property access after a call that returns an object
+fn get_arr() {
+    return [10, 20, 30];
+}
+print("Length from function return:", get_arr().length); // expect: Length from function return: 3

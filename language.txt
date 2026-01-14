@@ -1,0 +1,14 @@
+Code Example
+
+# We use "#" for comments
+# if let i = something this means it is variable
+# if const i = something this means it is constant
+# Type annotations possible like let i: i32 = 1;
+# Type inference possible like let i = 1; # is actually i32
+# functions goes like fn name(param1: i32, param2: str) -> i32 { body }
+# we use "->" for return type
+# we use "{}" for function body
+# we use "return" for return value
+# While loops possible like while condition { body } or while (condition) { body }
+# If statements possible like if condition { body } or if (condition) { body }
+# same goes for else if and else

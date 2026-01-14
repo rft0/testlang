@@ -1,0 +1,16 @@
+let content = read_file("test.txt");
+print("File content:", content);
+
+let numStr = "123";
+let num = int(numStr);
+print("Parsed int:", num + 1);
+
+let val = 45.5;
+let strVal = str(val);
+print("Stringified double:", strVal);
+
+let boolVal = true;
+print("Boolean:", boolVal);
+
+let nilVal = nil;
+print("Nil:", nilVal);

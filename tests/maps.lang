@@ -1,0 +1,24 @@
+// Basic Map
+let m = {"a": 1, "b": 2};
+print(m["a"]); // expect: 1
+print(m["b"]); // expect: 2
+
+// Update
+m["a"] = 10;
+print(m["a"]); // expect: 10
+
+// New key
+m["c"] = 30;
+print(m["c"]); // expect: 30
+
+m["d"] = [1, 2, 3, 4, 5];
+print(m["d"][2]); // expect: 3
+
+// Mixed keys/values
+let complex = {1: "one", true: 2};
+print(complex[1]); // expect: one
+print(complex[true]); // expect: 2
+
+// Nested
+let nested = {"m": {"x": 5}};
+print(nested["m"]["x"]); // expect: 5

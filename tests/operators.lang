@@ -1,0 +1,16 @@
+// Logical operators
+print(true && true); // expect: true
+print(true && false); // expect: false
+print(false || true); // expect: true
+print(false || false); // expect: false
+
+// Bitwise operators
+print(5 & 3); // expect: 1
+print(5 | 3); // expect: 7
+print(5 ^ 3); // expect: 6
+print(~5); // expect: -6
+print(8 << 2); // expect: 32
+print(8 >> 2); // expect: 2
+
+// exit test (commented out as it would terminate)
+// exit(0);

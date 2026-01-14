@@ -1,0 +1,15 @@
+// Print arrays directly
+let arr = [1, 2, 3];
+print(arr); // expect: [1, 2, 3]
+
+// Print maps directly
+let m = {"a": 1, "b": 2};
+print(m); // expect: {"a": 1, "b": 2}
+
+// Nested array
+let nested = [[1, 2], [3, 4]];
+print(nested); // expect: [[1, 2], [3, 4]]
+
+// Complex structure
+let complex = {"arr": [1, 2, 3], "map": {"x": 10}};
+print(complex); // expect: {"arr": [1, 2, 3], "map": {"x": 10}}
